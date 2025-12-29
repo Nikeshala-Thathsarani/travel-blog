@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traveler Profile</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        
+        body {
+            background-color: #f0f8ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .profile-box {
+            width: 100%;
+            max-width: 800px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        .profile-header {
+            background: linear-gradient(to right, #4b6cb7, #182848);
+            padding: 30px;
+            text-align: center;
+            color: white;
+        }
+        
+        .profile-photo {
+            width: 150px;
+            height: 210px;
+            margin: 0 auto 15px;
+            border-radius: 50%;
+            background-color: white;
+            border: 4px solid white;
+            overflow: hidden;
+        }
+        
+        .profile-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 20%; /* Adjust this - 30% from top */
+        }
+        
+        .name {
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+        
+        .title {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        
+        .content-section {
+            padding: 30px;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        .section-title {
+            color: #182848;
+            border-bottom: 2px solid #4b6cb7;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+        
+        .about-text {
+            line-height: 1.6;
+            color: #333;
+            font-size: 16px;
+        }
+        
+        .interest-list {
+            list-style-type: none;
+        }
+        
+        .interest-item {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            color: #444;
+            font-size: 16px;
+        }
+        
+        .interest-item:last-child {
+            border-bottom: none;
+        }
+        
+        .simple-bullet {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            background-color: #4b6cb7;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+        
+        .contact-info {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-top: 1px solid #eee;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        
+        .contact-item {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-box">
+        <div class="profile-header">
+            <div class="profile-photo">
+                <!-- CHANGE THIS LINE - Put your photo here -->
+                <img src="profile.jpg" alt="Nikeshala Thathsarani" class="profile-img">
+            </div>
+            <h1 class="name">Nikeshala Thathsarani</h1>
+            <p class="title">World Explorer & Adventurer</p>
+        </div>
+        
+        <div class="content-section">
+            <div class="section">
+                <h2 class="section-title">About Me</h2>
+                <p class="about-text">
+                    Hello! I'm a traveler who enjoys exploring different cultures, tasting new foods, and finding hidden places around the world. I believe journeys teach us something new and help us grow. The best souvenirs are the memories I make along the way.
+                </p>
+                </div>
+            
+            <div class="section">
+                <h2 class="section-title">My Travel Passions</h2>
+                <ul class="interest-list">
+                    <li class="interest-item">
+                        <span class="simple-bullet"></span>
+                        Outdoor adventures and mountain hiking
+                    </li>
+                    <li class="interest-item">
+                        <span class="simple-bullet"></span>
+                        Exploring old ruins and historical places
+                    </li>
+                    <li class="interest-item">
+                        <span class="simple-bullet"></span>
+                        Trying local street food
+                    </li>
+                    <li class="interest-item">
+                        <span class="simple-bullet"></span>
+                        Beach exploring and sunset watching
+                    </li>
+                    <li class="interest-item">
+                        <span class="simple-bullet"></span>
+                        taking photos of different cultures
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="contact-info">
+            <div class="contact-item">
+                &#9993; nikeshala123@gmail.com
+            </div>
+            <div class="contact-item">
+                &#128222; +94 712233444
+            </div>
+        </div>
+    </div>
+</body>
+</html>
